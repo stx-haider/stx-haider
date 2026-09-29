@@ -17,7 +17,6 @@ This is a profile where I'll be uploading my machine learning projects, computer
 
 ### A Bit About Me
 
-* 🎥 I run a YouTube coding channel called Coffee or Code
 * 🏋️‍♂️ Into physical fitness and personal grooming
 * ☕ Definitely a coffee person
 * 🧱 I like building things that bridge the gap between AI software and hardware
